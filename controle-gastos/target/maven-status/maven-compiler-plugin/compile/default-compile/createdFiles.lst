@@ -1,0 +1,6 @@
+com\entra21\model\Gasto.class
+com\entra21\db\UsuarioDAO.class
+com\entra21\controller\CasdastroServlet.class
+com\entra21\controller\LoginServlet.class
+com\entra21\db\ConexaoDB.class
+com\entra21\model\Usuario.class
